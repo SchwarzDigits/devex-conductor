@@ -1,0 +1,9 @@
+[tools]
+go = "1.27.5"
+pnpm = "12.28.0"
+task = "3.55.0"
+golangci-lint = "2.16.0"
+govulncheck = "1.10.0"
+
+[tool_alias]
+"govulncheck" = "go:golang.org/x/vuln/cmd/govulncheck"

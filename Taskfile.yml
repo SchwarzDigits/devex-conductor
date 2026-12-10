@@ -1,0 +1,47 @@
+version: "3"
+
+tasks:
+  unit-tests:
+    desc: Run Go unit tests
+    deps:
+      - build-ui
+    cmds:
+      - go test ./...
+
+  lint:
+    desc: Run Go static analysis
+    deps:
+      - build-ui
+    cmds:
+      - golangci-lint run ./...
+
+  lint-fix:
+    desc: Go Linting incl. Fixing
+    cmds:
+      - go mod tidy
+      - go get -u ./...
+      - go fix ./cmd/...
+      - go fix ./internal/...
+      - golangci-lint run --fix ./...
+
+  format:
+    desc: Go Formatting
+    cmds:
+      - gofumpt -l -w cmd internal
+
+  build-ui:
+    desc: Build Onyx Vue 3 UI bundle into web/dist
+    dir: web
+    cmds:
+      - pnpm install --frozen-lockfile
+      - pnpm run build
+    sources:
+      - src/**/*
+      - public/**/*
+      - index.html
+      - package.json
+      - pnpm-lock.yaml
+      - vite.config.ts
+      - tsconfig.json
+    generates:
+      - dist/index.html

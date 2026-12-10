@@ -1,0 +1,74 @@
+version: "2"
+linters:
+  default: none
+  enable:
+    - bodyclose
+    - errcheck
+    - errorlint
+    - govet
+    - ineffassign
+    - misspell
+    - nilerr
+    - revive
+    - staticcheck
+    - unused
+    - gocritic
+    - wsl_v5
+    - whitespace
+    - nlreturn
+    - exhaustive
+    - testifylint
+    - nilnil
+  settings:
+    wsl_v5:
+      allow-first-in-block: true
+      allow-whole-block: false
+      branch-max-lines: 2
+    testifylint:
+      enable-all: true
+    revive:
+      rules:
+        - name: var-naming
+          severity: warning
+        - name: dot-imports
+          severity: warning
+  exclusions:
+    generated: lax
+    presets:
+      - comments
+      - common-false-positives
+      - legacy
+      - std-error-handling
+    rules:
+      - linters:
+          - errcheck
+        path: _test\.go
+      - linters:
+          - revive
+        text: exported (function|method|type|const|var) .* should have comment
+    paths:
+      - third_party$
+      - builtin$
+      - examples$
+      - external$
+issues:
+  max-issues-per-linter: 0
+  max-same-issues: 0
+  uniq-by-line: false
+formatters:
+  enable:
+    - gofumpt
+    - goimports
+  settings:
+    gofumpt:
+      extra:
+        group-params: true
+    goimports:
+      local-prefixes:
+        - dev.azure.com/schwarzit-
+  exclusions:
+    generated: lax
+    paths:
+      - third_party$
+      - builtin$
+      - examples$

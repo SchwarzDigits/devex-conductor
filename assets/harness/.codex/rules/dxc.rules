@@ -1,0 +1,8 @@
+# Codex execpolicy rules for devex-conductor (dxc).
+# AI phases must never mutate VCS history; Finalize handles commits and PRs.
+
+prefix_rule(
+    pattern = ["git", ["commit", "push", "merge", "rebase"]],
+    decision = "forbidden",
+    justification = "dxc AI phases must not commit, push, merge, or rebase; Deliver handles VCS finalization.",
+)

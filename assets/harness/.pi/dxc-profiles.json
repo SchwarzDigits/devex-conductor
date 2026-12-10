@@ -1,0 +1,56 @@
+{
+  "profiles": {
+    "dxc-spec": {
+      "tools": "read,grep,find,ls,bash,edit,write",
+      "prompt": "prompts/dxc-spec.md",
+      "thinking": "high",
+      "skills": [
+        "dxc-worktree-setup",
+        "dxc-plan-authoring",
+        "dxc-adr-authoring"
+      ],
+      "allow_external_skills": true
+    },
+    "dxc-implement": {
+      "tools": "read,grep,find,ls,bash,edit,write",
+      "prompt": "prompts/dxc-implement.md",
+      "thinking": "high",
+      "skills": [],
+      "allow_external_skills": true
+    },
+    "dxc-review": {
+      "tools": "read,grep,find,ls",
+      "prompt": "prompts/dxc-review.md",
+      "thinking": "medium",
+      "skills": [
+        "dxc-review-checklist"
+      ],
+      "allow_external_skills": false
+    },
+    "dxc-coverage": {
+      "tools": "read,grep,find,ls,bash",
+      "prompt": "prompts/dxc-coverage.md",
+      "thinking": "medium",
+      "skills": [
+        "dxc-coverage-heuristics"
+      ],
+      "allow_external_skills": false
+    },
+    "dxc-metadata": {
+      "tools": "",
+      "prompt": "prompts/dxc-metadata.md",
+      "thinking": "low",
+      "skills": [],
+      "allow_external_skills": false
+    },
+    "dxc-finalize": {
+      "tools": "read,grep,find,ls",
+      "prompt": "prompts/dxc-finalize.md",
+      "thinking": "low",
+      "skills": [
+        "dxc-commit-message"
+      ],
+      "allow_external_skills": false
+    }
+  }
+}

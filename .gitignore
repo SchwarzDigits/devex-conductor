@@ -1,0 +1,48 @@
+# DXC & Task runner
+.dxc/
+.task/
+
+# Go builds, binaries, tests & coverage
+/dxc
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.txt
+coverage.html
+
+# Frontend (web/)
+node_modules/
+**/node_modules/
+web/dist/
+web/.vite/
+*.tsbuildinfo
+web/package-lock.json
+web/pnpm-workspace.yaml
+
+# Python (web/scripts/)
+__pycache__/
+*.py[cod]
+.venv/
+
+# SQLite, logs, temporary files & local environment files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.log
+*.tmp
+.env
+.env.*.local
+!.env.example
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*~

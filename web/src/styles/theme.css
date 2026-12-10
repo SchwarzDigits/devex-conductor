@@ -1,0 +1,240 @@
+/* Digits-inspired public sit-onyx theme overrides (ADR 020 compliant) */
+:root.dark {
+  color-scheme: dark;
+}
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces & Neutral Scales */
+  --onyx-color-base-background-blank: light-dark(
+    var(--onyx-color-neutral-grayscale-white),
+    var(--onyx-color-neutral-steel-1100)
+  );
+  --onyx-color-base-background-tinted: light-dark(
+    color-mix(in srgb, var(--onyx-color-neutral-steel-100) 50%, var(--onyx-color-neutral-steel-200)),
+    var(--onyx-color-neutral-steel-1200)
+  );
+
+  --onyx-color-base-neutral-100: light-dark(
+    var(--onyx-color-neutral-steel-100),
+    var(--onyx-color-neutral-steel-1100)
+  );
+  --onyx-color-base-neutral-200: light-dark(
+    var(--onyx-color-neutral-steel-200),
+    var(--onyx-color-neutral-steel-1000)
+  );
+  --onyx-color-base-neutral-300: light-dark(
+    var(--onyx-color-neutral-steel-300),
+    var(--onyx-color-neutral-steel-900)
+  );
+  --onyx-color-base-neutral-400: light-dark(
+    var(--onyx-color-neutral-steel-400),
+    var(--onyx-color-neutral-steel-800)
+  );
+  --onyx-color-base-neutral-500: light-dark(
+    var(--onyx-color-neutral-steel-500),
+    var(--onyx-color-neutral-steel-700)
+  );
+  --onyx-color-base-neutral-600: light-dark(
+    var(--onyx-color-neutral-steel-600),
+    var(--onyx-color-neutral-steel-600)
+  );
+  --onyx-color-base-neutral-700: light-dark(
+    var(--onyx-color-neutral-steel-700),
+    var(--onyx-color-neutral-steel-500)
+  );
+  --onyx-color-base-neutral-800: light-dark(
+    var(--onyx-color-neutral-steel-800),
+    var(--onyx-color-neutral-steel-400)
+  );
+  --onyx-color-base-neutral-900: light-dark(
+    var(--onyx-color-neutral-steel-900),
+    var(--onyx-color-neutral-steel-300)
+  );
+
+  /* Neutral Borders & Text */
+  --onyx-color-component-border-neutral: light-dark(
+    var(--onyx-color-neutral-steel-300),
+    var(--onyx-color-neutral-steel-800)
+  );
+  --onyx-color-component-border-neutral-hover: light-dark(
+    var(--onyx-color-neutral-steel-400),
+    var(--onyx-color-neutral-steel-700)
+  );
+  --onyx-color-text-icons-neutral-intense: light-dark(
+    var(--onyx-color-neutral-steel-1200),
+    var(--onyx-color-neutral-steel-100)
+  );
+  --onyx-color-text-icons-neutral-medium: light-dark(
+    var(--onyx-color-neutral-steel-800),
+    var(--onyx-color-neutral-steel-300)
+  );
+  --onyx-color-text-icons-neutral-soft: light-dark(
+    var(--onyx-color-neutral-steel-600),
+    var(--onyx-color-neutral-steel-400)
+  );
+  --onyx-color-text-icons-neutral-inverted: light-dark(
+    var(--onyx-color-neutral-steel-100),
+    var(--onyx-color-neutral-steel-1200)
+  );
+
+  /* Primary Mint/Cyan Scale */
+  --onyx-color-base-primary-100: light-dark(
+    var(--onyx-color-digits-mint-100),
+    var(--onyx-color-digits-mint-1200)
+  );
+  --onyx-color-base-primary-200: light-dark(
+    var(--onyx-color-digits-mint-200),
+    var(--onyx-color-digits-mint-1100)
+  );
+  --onyx-color-base-primary-300: light-dark(
+    var(--onyx-color-digits-mint-300),
+    var(--onyx-color-digits-mint-1000)
+  );
+  --onyx-color-base-primary-400: light-dark(
+    var(--onyx-color-digits-mint-400),
+    var(--onyx-color-digits-mint-900)
+  );
+  --onyx-color-base-primary-500: light-dark(
+    var(--onyx-color-digits-mint-500),
+    var(--onyx-color-digits-mint-800)
+  );
+  --onyx-color-base-primary-600: light-dark(
+    var(--onyx-color-digits-mint-600),
+    var(--onyx-color-digits-mint-700)
+  );
+  --onyx-color-base-primary-700: light-dark(
+    var(--onyx-color-digits-mint-700),
+    var(--onyx-color-digits-mint-600)
+  );
+  --onyx-color-base-primary-800: light-dark(
+    var(--onyx-color-digits-mint-800),
+    var(--onyx-color-digits-mint-500)
+  );
+  --onyx-color-base-primary-900: light-dark(
+    var(--onyx-color-digits-mint-900),
+    var(--onyx-color-digits-mint-300)
+  );
+
+  --onyx-color-component-cta-default: light-dark(
+    var(--onyx-color-digits-mint-900),
+    var(--onyx-color-digits-mint-800)
+  );
+  --onyx-color-component-cta-default-hover: light-dark(
+    var(--onyx-color-digits-mint-1000),
+    var(--onyx-color-digits-mint-600)
+  );
+  --onyx-color-component-border-primary: light-dark(
+    var(--onyx-color-digits-mint-600),
+    var(--onyx-color-digits-mint-500)
+  );
+  --onyx-color-component-border-primary-hover: light-dark(
+    var(--onyx-color-digits-mint-700),
+    var(--onyx-color-digits-mint-400)
+  );
+  --onyx-color-component-focus-primary: light-dark(
+    var(--onyx-color-digits-mint-500),
+    var(--onyx-color-digits-mint-400)
+  );
+  --onyx-color-text-icons-primary-intense: light-dark(
+    var(--onyx-color-digits-mint-900),
+    var(--onyx-color-digits-mint-300)
+  );
+  --onyx-color-text-icons-primary-medium: light-dark(
+    var(--onyx-color-digits-mint-800),
+    var(--onyx-color-digits-mint-400)
+  );
+  --onyx-color-text-icons-primary-soft: light-dark(
+    var(--onyx-color-digits-mint-600),
+    var(--onyx-color-digits-mint-500)
+  );
+
+  /* Semantic Status: Success */
+  --onyx-color-base-success-100: light-dark(
+    var(--onyx-color-system-green-100),
+    var(--onyx-color-system-green-1200)
+  );
+  --onyx-color-base-success-200: light-dark(
+    var(--onyx-color-system-green-200),
+    var(--onyx-color-system-green-1100)
+  );
+  --onyx-color-base-success-400: light-dark(
+    var(--onyx-color-system-green-400),
+    var(--onyx-color-system-green-800)
+  );
+  --onyx-color-base-success-500: light-dark(
+    var(--onyx-color-system-green-500),
+    var(--onyx-color-system-green-600)
+  );
+  --onyx-color-text-icons-success-intense: light-dark(
+    var(--onyx-color-system-green-900),
+    var(--onyx-color-system-green-300)
+  );
+
+  /* Semantic Status: Warning */
+  --onyx-color-base-warning-100: light-dark(
+    var(--onyx-color-digits-orange-100),
+    var(--onyx-color-digits-orange-1200)
+  );
+  --onyx-color-base-warning-200: light-dark(
+    var(--onyx-color-digits-orange-200),
+    var(--onyx-color-digits-orange-1100)
+  );
+  --onyx-color-base-warning-400: light-dark(
+    var(--onyx-color-digits-orange-400),
+    var(--onyx-color-digits-orange-800)
+  );
+  --onyx-color-base-warning-500: light-dark(
+    var(--onyx-color-digits-orange-500),
+    var(--onyx-color-digits-orange-600)
+  );
+  --onyx-color-text-icons-warning-intense: light-dark(
+    var(--onyx-color-digits-orange-900),
+    var(--onyx-color-digits-orange-300)
+  );
+
+  /* Semantic Status: Danger */
+  --onyx-color-base-danger-100: light-dark(
+    var(--onyx-color-system-red-100),
+    var(--onyx-color-system-red-1200)
+  );
+  --onyx-color-base-danger-200: light-dark(
+    var(--onyx-color-system-red-200),
+    var(--onyx-color-system-red-1100)
+  );
+  --onyx-color-base-danger-400: light-dark(
+    var(--onyx-color-system-red-400),
+    var(--onyx-color-system-red-800)
+  );
+  --onyx-color-base-danger-500: light-dark(
+    var(--onyx-color-system-red-500),
+    var(--onyx-color-system-red-600)
+  );
+  --onyx-color-text-icons-danger-intense: light-dark(
+    var(--onyx-color-system-red-900),
+    var(--onyx-color-system-red-300)
+  );
+
+  /* Semantic Status: Info */
+  --onyx-color-base-info-100: light-dark(
+    var(--onyx-color-system-purple-100),
+    var(--onyx-color-system-purple-1200)
+  );
+  --onyx-color-base-info-200: light-dark(
+    var(--onyx-color-system-purple-200),
+    var(--onyx-color-system-purple-1100)
+  );
+  --onyx-color-base-info-400: light-dark(
+    var(--onyx-color-system-purple-400),
+    var(--onyx-color-system-purple-800)
+  );
+  --onyx-color-base-info-500: light-dark(
+    var(--onyx-color-system-purple-500),
+    var(--onyx-color-system-purple-600)
+  );
+  --onyx-color-text-icons-info-intense: light-dark(
+    var(--onyx-color-system-purple-900),
+    var(--onyx-color-system-purple-300)
+  );
+}

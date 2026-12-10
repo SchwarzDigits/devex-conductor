@@ -1,0 +1,78 @@
+{
+  "id": "/",
+  "name": "DevEx Conductor",
+  "short_name": "DXC",
+  "description": "Deterministic Engineering Workflows for AI-assisted software engineering",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000e19",
+  "theme_color": "#081723",
+  "icons": [
+    {
+      "src": "/icons/dxc-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "New Run",
+      "short_name": "New Run",
+      "description": "Start a new workflow run",
+      "url": "/?newRun=1",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Projects",
+      "short_name": "Projects",
+      "description": "Open the projects workspace",
+      "url": "/?tab=projects",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Global Runs",
+      "short_name": "Runs",
+      "description": "View global workflow runs",
+      "url": "/?tab=runs",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
